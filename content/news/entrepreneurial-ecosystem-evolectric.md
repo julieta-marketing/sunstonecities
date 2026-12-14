@@ -2,7 +2,7 @@
 slug: "entrepreneurial-ecosystem-evolectric"
 title: "Entrepreneurial Ecosystem Makes Connections at Evolectric"
 subtitle: "How Long Beach's entrepreneurial ecosystem connects founders, talent, and capital to support Evolectric's growth."
-date: "December 14, 2026"
+date: "December 10, 2026"
 category: "Firm News"
 titleImage: "/news/entrepreneurial-ecosystem-evolectric.png"
 ---

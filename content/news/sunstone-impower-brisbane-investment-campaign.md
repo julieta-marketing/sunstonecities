@@ -21,7 +21,7 @@ The campaign builds on the Memorandum of Cooperation signed Sept. 1, 2026, by th
 
 “Public-private partnerships and foreign direct investment are how regions build what comes next. We are proud to work with the Council of Mayors (SEQ) to connect the Brisbane Region with California partners and capital, and to help California companies pursue opportunities in one of Australia’s fastest-growing regions,” said John Keisler, CEO & Managing Member, Sunstone Cities.
 
-[Watch the official campaign announcement on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7539494396279521280).
+[Watch the official announcement on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7539494396279521280).
 
 Brisbane Region delegation to Southern California
 

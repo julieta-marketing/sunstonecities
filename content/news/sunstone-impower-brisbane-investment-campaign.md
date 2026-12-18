@@ -34,17 +34,17 @@ At the center of the visit are two business forums focused on trade, investment 
 - Los Angeles Business Forum: Two Host-City Economies: LA28 to Brisbane 2032. Thursday, Feb. 25, 2027, 8:30 a.m.–1 p.m. PT, U.S. Bank Tower, downtown Los Angeles. Presented in partnership with the Los Angeles Area Chamber of Commerce, the World Trade Center Los Angeles, and the Los Angeles County Economic Development Corporation (LAEDC). RSVP: [luma.com/rjclk7cj](https://luma.com/rjclk7cj)
 
 The delegation will also attend business receptions in Santa Barbara on Feb. 19 and in Orange County on Feb. 22, and tour industry, university and major-event sites across the regions. Both forums are free, and space is limited.
-
-###About Sunstone###
+---
+About Sunstone
 
 Sunstone Investment Group (Sunstone) is a diversified private capital firm headquartered in Irvine, California, specializing in public-private partnerships (P3s). Founded in 2015, Sunstone creates opportunities for economic growth through innovative P3s, drawing on its experience across government, education and the private sector. The firm helps attract foreign direct investment to the communities it serves, connecting international regions, investors and companies with U.S. partners, capital and markets, and helping U.S. companies pursue opportunities abroad.
 
 Through Sunstone Cities, its public sector arm, Sunstone helps local governments unlock growth, attract investment and build resilient communities. Drawing on decades of local government experience, Sunstone Cities offers economic development consulting, staff augmentation and Public Infrastructure Financing Solutions (PIFS), using P3s to move communities from strategy to execution to capital and to drive new business formation, infrastructure development and job creation. For more information, visit [sunstonecities.com](https://sunstonecities.com).
 
-###About IMPOWER###
+About IMPOWER
 
 IMPOWER Group, Inc. provides strategic services consulting to public, private and non-profit clients including contract CEO leadership, public affairs and government relations, economic development (including international partnerships) and operational management. IMPOWER is principally focused on developing, cultivating and deepening cross-sector partnerships to catalyze policies and initiatives that achieve client objectives. IMPOWER Principals have served in CEO or leadership positions in business, news media, major economic development organizations as well as in state and local government.
 
 Media contacts
 
-United States: Jennifer Huang, Sunstone, jennifer.huang@sunstoneinvestment.com, 562-732-0617
+United States: Jennifer Huang, Sunstone, jennifer.huang@sunstoneinvestment.com(mailto:jennifer.huang@sunstoneinvestment.com), 562-732-0617

@@ -82,15 +82,6 @@ const profiles = [
       'Julie Ta brings a versatile background in social media management, marketing, website design, content creation, and event planning. Focused on using creativity to create meaningful change, she develops innovative marketing strategies that support community impact. At Sunstone Cities, Julie elevates the firm’s presence across platforms by showcasing key projects and initiatives that advance economic development.',
   },
   {
-    name: 'Giselle Melendez-Cruz',
-    title: 'Research & Management Analyst',
-    image: '/team-headshots/Giselle-Melendez-Cruz-unified-gray.jpg',
-    linkedin: 'https://www.linkedin.com/in/giselle-melendez/',
-    email: 'Giselle.Melendez-Cruz@SunstoneCities.com',
-    description:
-      'Giselle Melendez-Cruz brings hands-on experience coordinating nonprofit operations and supporting economic stability initiatives across Los Angeles County. Her work has included community outreach, housing workshops, and connecting residents to resources in partnership with the Housing Authority of the City of Los Angeles. She is committed to improving economic quality of life for underserved communities through strategic services and public-private partnerships.',
-  },
-  {
     name: 'Hannah Cruz',
     title: 'Research & Management Analyst',
     image: '/team-headshots/Hannah-Cruz-unified-gray.jpg',

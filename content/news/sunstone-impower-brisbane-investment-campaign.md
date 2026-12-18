@@ -21,7 +21,7 @@ The campaign builds on the Memorandum of Cooperation signed Sept. 1, 2026, by th
 
 “Public-private partnerships and foreign direct investment are how regions build what comes next. We are proud to work with the Council of Mayors (SEQ) to connect the Brisbane Region with California partners and capital, and to help California companies pursue opportunities in one of Australia’s fastest-growing regions,” said John Keisler, CEO & Managing Member, Sunstone Cities.
 
-**Brisbane Region delegation to Southern California**
+Brisbane Region delegation to Southern California
 
 The campaign’s first milestone is the Brisbane Region’s business delegation to Southern California, Feb. 19–26, 2027. More than 60 senior business delegates from the Brisbane Region, traveling with the region’s civic leaders and led by the Council of Mayors (SEQ), will spend eight days in four regions, Santa Barbara, Long Beach, Orange County, and Los Angeles, to build partnerships, capital links and Games know-how between LA28 and Brisbane 2032.
 
@@ -33,16 +33,16 @@ At the center of the visit are two business forums focused on trade, investment 
 
 The delegation will also attend business receptions in Santa Barbara on Feb. 19 and in Orange County on Feb. 22, and tour industry, university and major-event sites across the regions. Both forums are free, and space is limited.
 
-### About Sunstone
+About Sunstone
 
 Sunstone Investment Group (Sunstone) is a diversified private capital firm headquartered in Irvine, California, specializing in public-private partnerships (P3s). Founded in 2015, Sunstone creates opportunities for economic growth through innovative P3s, drawing on its experience across government, education and the private sector. The firm helps attract foreign direct investment to the communities it serves, connecting international regions, investors and companies with U.S. partners, capital and markets, and helping U.S. companies pursue opportunities abroad.
 
 Through Sunstone Cities, its public sector arm, Sunstone helps local governments unlock growth, attract investment and build resilient communities. Drawing on decades of local government experience, Sunstone Cities offers economic development consulting, staff augmentation and Public Infrastructure Financing Solutions (PIFS), using P3s to move communities from strategy to execution to capital and to drive new business formation, infrastructure development and job creation. For more information, visit [sunstonecities.com](https://sunstonecities.com).
 
-### About IMPOWER
+About IMPOWER
 
 IMPOWER Group, Inc. provides strategic services consulting to public, private and non-profit clients including contract CEO leadership, public affairs and government relations, economic development (including international partnerships) and operational management. IMPOWER is principally focused on developing, cultivating and deepening cross-sector partnerships to catalyze policies and initiatives that achieve client objectives. IMPOWER Principals have served in CEO or leadership positions in business, news media, major economic development organizations as well as in state and local government.
 
-### Media contacts
+Media contacts
 
-United States: Jennifer Huang, Sunstone, jennifer.huang@sunstoneinvestment.com, 562-732-0617
+United States: Jennifer Huang, Sunstone, [mailto:jennifer.huang@sunstoneinvestment.com], 562-732-0617

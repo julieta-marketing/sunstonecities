@@ -35,7 +35,7 @@ Los Angeles Business Forum: Two Host-City Economies: LA28 to Brisbane 2032. Thur
 
 The delegation will also attend business receptions in Santa Barbara on Feb. 19 and in Orange County on Feb. 22, and tour industry, university and major-event sites across the regions. Both forums are free, and space is limited.
 
----
+<hr />
 
 About Sunstone
 
@@ -49,4 +49,4 @@ IMPOWER Group, Inc. provides strategic services consulting to public, private an
 
 Media contacts
 
-United States: Jennifer Huang, Sunstone, [jennifer.huang@sunstoneinvestment.com](mailto:jennifer.huang@sunstoneinvestment.com), 562-732-0617
+United States: Jennifer Huang, Sunstone, jennifer.huang@sunstoneinvestment.com, 562-732-0617

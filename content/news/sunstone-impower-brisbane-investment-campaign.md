@@ -23,7 +23,7 @@ The campaign builds on the Memorandum of Cooperation signed Sept. 1, 2026, by th
 
 [Watch the official announcement on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7539494396279521280).
 
-##Brisbane Region delegation to Southern California##
+### Brisbane Region delegation to Southern California
 
 The campaign’s first milestone is the Brisbane Region’s business delegation to Southern California, Feb. 19–26, 2027. More than 60 senior business delegates from the Brisbane Region, traveling with the region’s civic leaders and led by the Council of Mayors (SEQ), will spend eight days in four regions, Santa Barbara, Long Beach, Orange County, and Los Angeles, to build partnerships, capital links and Games know-how between LA28 and Brisbane 2032.
 

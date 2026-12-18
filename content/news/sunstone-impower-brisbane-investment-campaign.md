@@ -29,12 +29,14 @@ The campaign’s first milestone is the Brisbane Region’s business delegation 
 
 At the center of the visit are two business forums focused on trade, investment and business partnership in three priority sectors: infrastructure and urban development, advanced manufacturing, and the sports economy.
 
-- Long Beach Business Forum: Trade, Industry and Waterfront Transformation. Tuesday, Feb. 23, 2027, 8:30–11:30 a.m. PT, the Queen Mary, Long Beach. Presented in partnership with Invest Long Beach. RSVP: [luma.com/m8jmjxeq](https://luma.com/m8jmjxeq)
+-Long Beach Business Forum: Trade, Industry and Waterfront Transformation. Tuesday, Feb. 23, 2027, 8:30–11:30 a.m. PT, the Queen Mary, Long Beach. Presented in partnership with Invest Long Beach. RSVP: [luma.com/m8jmjxeq](https://luma.com/m8jmjxeq)
 
-- Los Angeles Business Forum: Two Host-City Economies: LA28 to Brisbane 2032. Thursday, Feb. 25, 2027, 8:30 a.m.–1 p.m. PT, U.S. Bank Tower, downtown Los Angeles. Presented in partnership with the Los Angeles Area Chamber of Commerce, the World Trade Center Los Angeles, and the Los Angeles County Economic Development Corporation (LAEDC). RSVP: [luma.com/rjclk7cj](https://luma.com/rjclk7cj)
+-Los Angeles Business Forum: Two Host-City Economies: LA28 to Brisbane 2032. Thursday, Feb. 25, 2027, 8:30 a.m.–1 p.m. PT, U.S. Bank Tower, downtown Los Angeles. Presented in partnership with the Los Angeles Area Chamber of Commerce, the World Trade Center Los Angeles, and the Los Angeles County Economic Development Corporation (LAEDC). RSVP: [luma.com/rjclk7cj](https://luma.com/rjclk7cj)
 
 The delegation will also attend business receptions in Santa Barbara on Feb. 19 and in Orange County on Feb. 22, and tour industry, university and major-event sites across the regions. Both forums are free, and space is limited.
+
 ---
+
 About Sunstone
 
 Sunstone Investment Group (Sunstone) is a diversified private capital firm headquartered in Irvine, California, specializing in public-private partnerships (P3s). Founded in 2015, Sunstone creates opportunities for economic growth through innovative P3s, drawing on its experience across government, education and the private sector. The firm helps attract foreign direct investment to the communities it serves, connecting international regions, investors and companies with U.S. partners, capital and markets, and helping U.S. companies pursue opportunities abroad.

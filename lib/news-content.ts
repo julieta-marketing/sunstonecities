@@ -15,6 +15,8 @@ export interface NewsArticleSection {
   heading: string
   paragraphs?: string[]
   bullets?: string[]
+  /** Raw Markdown of the section body, rendered in order on the article page. */
+  markdown?: string
 }
 
 export interface NewsArticle {
@@ -152,6 +154,7 @@ function parseArticleSection(heading: string, content: string) {
     heading,
     ...(paragraphs.length ? { paragraphs } : {}),
     ...(bullets.length ? { bullets } : {}),
+    ...(content.trim() ? { markdown: content.trim() } : {}),
   }
 }
 
@@ -167,7 +170,7 @@ function parseBody(body: string) {
     const paragraphs = parseBlocks(body)
     return {
       sections: paragraphs.length
-        ? [{ heading: 'Feature', paragraphs }]
+        ? [{ heading: 'Feature', paragraphs, markdown: body.trim() }]
         : [{ heading: 'Feature', paragraphs: [] }],
       lists,
     }

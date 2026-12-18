@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import ReactMarkdown, { type Components } from 'react-markdown'
+import remarkGfm from 'remark-gfm'
 import { ArrowLeft, ArrowUpRight, CalendarDays } from 'lucide-react'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
@@ -51,6 +53,69 @@ function renderInlineLinks(text: string) {
   }
 
   return parts.length ? parts : text
+}
+
+const articleParagraphClass = 'text-base leading-[1.75] text-muted-foreground sm:text-[1.05rem]'
+
+/*
+ * Article bodies are written in standard Markdown (the same syntax the GitHub
+ * preview shows): **bold**, *italic*, ### subheadings, --- dividers, lists,
+ * [links](https://...) and [email](mailto:...). Rendered in the order written.
+ */
+const articleMarkdownComponents: Components = {
+  p: ({ children }) => <p className={articleParagraphClass}>{children}</p>,
+  h1: ({ children }) => (
+    <h3 className="font-display pt-2 text-xl font-semibold tracking-tight text-foreground sm:text-2xl">{children}</h3>
+  ),
+  h2: ({ children }) => (
+    <h3 className="font-display pt-2 text-xl font-semibold tracking-tight text-foreground sm:text-2xl">{children}</h3>
+  ),
+  h3: ({ children }) => (
+    <h3 className="font-display pt-2 text-xl font-semibold tracking-tight text-foreground sm:text-2xl">{children}</h3>
+  ),
+  h4: ({ children }) => (
+    <h4 className="font-display pt-1 text-lg font-semibold tracking-tight text-foreground">{children}</h4>
+  ),
+  strong: ({ children }) => <strong className="font-semibold text-foreground">{children}</strong>,
+  em: ({ children }) => <em>{children}</em>,
+  hr: () => <hr className="my-8 border-border" />,
+  a: ({ href, children }) => {
+    const isWeb = typeof href === 'string' && /^https?:\/\//.test(href)
+    return (
+      <a
+        href={href}
+        className={inlineLinkClass}
+        {...(isWeb ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+      >
+        {children}
+      </a>
+    )
+  },
+  ul: ({ children }) => (
+    <ul className="list-disc space-y-3 pl-5 pt-1 text-base leading-relaxed text-muted-foreground marker:text-primary">
+      {children}
+    </ul>
+  ),
+  ol: ({ children }) => (
+    <ol className="list-decimal space-y-3 pl-5 pt-1 text-base leading-relaxed text-muted-foreground marker:text-primary">
+      {children}
+    </ol>
+  ),
+  li: ({ children }) => <li className="pl-1">{children}</li>,
+  blockquote: ({ children }) => (
+    <blockquote className="border-l-2 border-primary pl-4 italic text-muted-foreground">{children}</blockquote>
+  ),
+  img: () => null,
+}
+
+function ArticleMarkdown({ markdown }: { markdown: string }) {
+  return (
+    <div className="space-y-5">
+      <ReactMarkdown remarkPlugins={[remarkGfm]} components={articleMarkdownComponents}>
+        {markdown}
+      </ReactMarkdown>
+    </div>
+  )
 }
 
 function renderInlineLabel(label: string) {
@@ -188,6 +253,10 @@ export default async function NewsArticlePage({ params }: NewsArticlePageProps) 
                         {section.heading}
                       </h2>
 
+                      {section.markdown ? (
+                        <ArticleMarkdown markdown={section.markdown} />
+                      ) : (
+                        <>
                       {section.paragraphs?.map((paragraph) => (
                         <p
                           key={paragraph}
@@ -206,6 +275,8 @@ export default async function NewsArticlePage({ params }: NewsArticlePageProps) 
                             </li>
                           ))}
                         </ul>
+                      )}
+                        </>
                       )}
                     </section>
                   ))}

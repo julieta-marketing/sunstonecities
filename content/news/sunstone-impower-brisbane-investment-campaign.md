@@ -45,4 +45,4 @@ IMPOWER Group, Inc. provides strategic services consulting to public, private an
 
 Media contacts
 
-United States: Jennifer Huang, Sunstone, [mailto:jennifer.huang@sunstoneinvestment.com], 562-732-0617
+United States: Jennifer Huang, Sunstone, jennifer.huang@sunstoneinvestment.com, 562-732-0617
